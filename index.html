@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NaingLuu App Development Class</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Myanmar3', 'Pyidaungsu', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .logo {
+            font-size: 3rem;
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        
+        h1 {
+            color: #333;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+        
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .benefits {
+            grid-column: 1 / -1;
+        }
+        
+        h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+        
+        h3 {
+            color: #764ba2;
+            margin: 15px 0 10px;
+        }
+        
+        ul {
+            list-style-type: none;
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 12px;
+            position: relative;
+        }
+        
+        li:before {
+            content: "✓";
+            color: #28a745;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: bold;
+        }
+        
+        .enrollment {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            color: #e74c3c;
+            margin: 15px 0;
+        }
+        
+        .telegram-btn {
+            display: inline-block;
+            background: #0088cc;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 136, 204, 0.4);
+        }
+        
+        .telegram-btn:hover {
+            background: #006da3;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 136, 204, 0.6);
+        }
+        
+        .motivation {
+            font-style: italic;
+            text-align: center;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            margin-top: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            border-left: 5px solid #667eea;
+        }
+        
+        .motivation-text {
+            font-size: 1.3rem;
+            color: #333;
+            line-height: 1.8;
+        }
+        
+        .author {
+            text-align: right;
+            margin-top: 15px;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+            <h1>NaingLuu App Development Class</h1>
+            <p class="tagline">အနာဂတ်ရဲ့ Developer တစ်ယောက်ဖြစ်လာဖို့ ပထမဆုံးခြေလှမ်း</p>
+        </header>
+        
+        <div class="content">
+            <div class="card">
+                <h2>App Development သင်ယူခြင်း၏ အကျိုးကျေးဇူးများ</h2>
+                <ul>
+                    <li><span class="highlight">ဝင်ငွေကောင်းမွန်ခြင်း</span> - App Developer တစ်ဦးအနေဖြင့် တစ်လလျှင် ၅၀၀,၀၀၀မှ၂,၀၀၀၀၀၀ ကျပ် အထိ ဝင်ငွေရရှိနိုင်ပါသည်</li>
+                    <li><span class="highlight">လွတ်လပ်သောအလုပ်</span> - ကိုယ်ပိုင် အချိန်ဇယားဖြင့် အလုပ်လုပ်နိုင်ခြင်း</li>
+                    <li><span class="highlight">ကမ္ဘာတစ်ဝှမ်းရှိ ဖောက်သည်များ</span> - Online မှတစ်ဆင့် နိုင်ငံတကာဖောက်သည်များနှင့် အလုပ်လုပ်ကိုင်နိုင်ခြင်း</li>
+                    <li><span class="highlight">အတွေ့အကြုံများ</span> - ကိုယ်ပိုင် Project များဖန်တီးခြင်းဖြင့် Portfolio ကောင်းတစ်ခုတည်ဆောက်နိုင်ခြင်း</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h2>သင်တန်းအကြောင်း</h2>
+                <h3>သင်ကြားမည့်အကြောင်းအရာများ</h3>
+                <ul>
+                    <li>Mobile App Development အခြေခံမှ အဆင့်မြင့်အထိ</li>
+                    <li>UI/UX Design များရေးဆွဲနည်း</li>
+                    <li>Google Play Store နှင့် App Store သို့ App များတင်နည်း</li>
+                    <li>App Monetization နည်းလမ်းများ</li>
+                </ul>
+                
+                <h3>သင်တန်းအချိန်ဇယား</h3>
+                <ul>
+                    <li>တစ်ပတ်လျှင် ၂ရက်သင်ကြားပို့ချခြင်း</li>
+                    
+                    <li>အွန်လိုင်းမှတစ်ဆင့် သင်ယူနိုင်ခြင်း</li>
+                </ul>
+            </div>
+            
+            <div class="card benefits">
+                <h2>သင်တန်းပြီးဆုံးပါက ရရှိမည့်အကျိုးကျေးဇူးများ</h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div>
+                        <h3>စီးပွားရေးအရ</h3>
+                        <ul>
+                            <li>Freelance Project များရရှိခြင်း</li>
+                            <li>ကိုယ်ပိုင် App Business စတင်နိုင်ခြင်း</li>
+                            <li>Remote Job များရရှိခြင်း</li>
+                            <li>International Client များနှင့်အလုပ်လုပ်ကိုင်နိုင်ခြင်း</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>ကျွမ်းကျင်မှုအရ</h3>
+                        <ul>
+                            <li>Programming Language များကိုကျွမ်းကျင်စွာတတ်မြောက်ခြင်း</li>
+                            <li>Problem Solving Skills များတိုးတက်ခြင်း</li>
+                            <li>Project Management စွမ်းရည်မြင့်မားခြင်း</li>
+                            <li>IT Industry အတွက်လိုအပ်သော Skills များရရှိခြင်း</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="enrollment">
+            <h2>သင်တန်းအပ်နှံရန်</h2>
+            <p>သင်တန်းကြေး - <span class="price">၅၀၀၀ ကျပ်</span></p>
+            <p>ဆက်သွယ်ရန် - Telegram ကို အောက်ပါခလုတ်ကိုနှိပ်ပါ</p>
+            <a href="https://t.me/naingluu111" class="telegram-btn">
+                <i class="fab fa-telegram"></i> @naingluu111
+            </a>
+        </div>
+        
+        <div class="motivation">
+            <p class="motivation-text">"အောင်မြင်မှုဆိုတာ သင့်ရဲ့အိပ်မက်ထက် ကြီးမားတဲ့ စိန်ခေါ်မှုတွေကို ရင်ဆိုင်ဖို့ လိုအပ်ပါတယ်။ App Development သင်တန်းက သင့်ကို ဒီခရီးအတွက် ပြင်ဆင်ပေးနိုင်ပါတယ်။ ဒီနေ့ စတင်ပါ၊ မနက်ဖြန်မှာ သင့်ရဲ့ကိုယ်ပိုင် App ကို ဖန်တီးနိုင်တဲ့သူဖြစ်လာပါလိမ့်မယ်။"</p>
+            <p class="author">- NaingLuu App Development Class -</p>
+        </div>
+        
+        <footer>
+            <p>© 2025 NaingLuu App Development Class. သင်တို့ရဲ့အနာဂတ်.</p>
+        </footer>
+    </div>
+</body>
+</html>
